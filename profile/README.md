@@ -1,98 +1,117 @@
 <div align="center">
 
-<img src="https://iriscale.com/_next/image?url=%2Fimages%2Flogowhite.png&w=3840&q=75" alt="IriScale — AI Marketing Platform" width="280" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/justbuild-it/.github/main/profile/assets/iriscale-logo-dark-mode.png">
+  <img src="https://raw.githubusercontent.com/justbuild-it/.github/main/profile/assets/iriscale-logo-light-mode.png" alt="Iriscale" width="253" />
+</picture>
 
-# IriScale
-
-### The First AI That Plans, Recommends, and Executes Your Entire Marketing Operation
+### Get found when people ask AI, not just Google.
 
 [![Website](https://img.shields.io/badge/Website-iriscale.com-0066FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://iriscale.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-IriScale-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/iriscale)
-[![Facebook](https://img.shields.io/badge/Facebook-IriScale-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/iriscaleAI)
-[![Instagram](https://img.shields.io/badge/Instagram-IriScale-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iriscale)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Iriscale-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/iriscale)
+[![Facebook](https://img.shields.io/badge/Facebook-Iriscale-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/iriscaleAI)
+[![Instagram](https://img.shields.io/badge/Instagram-Iriscale-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iriscale)
 
 </div>
 
 ---
 
-## What Is IriScale?
+## What is Iriscale?
 
-**IriScale is an AI-powered B2B marketing platform** that replaces your entire marketing stack — strategy, content creation, social media management, AI search optimization, and competitive intelligence — with a single AI-driven conversation.
+**Iriscale is an AI search and marketing platform for B2B companies.** It tracks how you show up in Claude, ChatGPT, Gemini, Perplexity and Grok, then writes and publishes the content that closes the gaps.
 
-Our **Chief Marketing Agent (CMA)** connects to 13 live data sources across your business — competitors, keywords, content pipelines, social channels, and AI search rankings — and delivers end-to-end marketing execution. Not advice. Not templates. Actual execution.
+SEMrush gives you data. ChatGPT gives you a blank page. Neither tells you how you're doing in AI search, or fixes it for you. Iriscale is built to do both.
 
-> *"We stopped spending hours briefing freelancers. IriScale knows our products, customers, and voice."*
-> — CMO, TechFlow
+> *"We built Iriscale because every marketing tool we used started with a blank page. We wanted a platform that starts with strategy, understanding your market, your competitors, and your opportunities, and then creates marketing and execution that actually moves the needle."*
+> Dean Gannon, Founder, Iriscale
 
-🔗 **[Try IriScale →](https://iriscale.com)**
-
----
-
-## How the Chief Marketing Agent Works
-
-### 🔍 Assess — Full Marketing Health Check
-
-The CMA runs a structured marketing audit across your entire operation: what's set up, what's missing, what's strong, and where the gaps are. It connects to your company profile, knowledge base, competitor analyses, keyword repository, content architecture, published articles, social channels, AI search rankings, and more — giving you a complete picture in seconds.
-
-### 📋 Strategize — Phased Action Plans
-
-From the assessment, the CMA builds a sequenced marketing strategy with dependencies, effort estimates, and expected outcomes across three phases. It scores every gap by impact, urgency, and effort, then recommends the single highest-value action to take next. One clear move with a reason — not five vague options.
-
-### ✍️ Create — AI-Generated, On-Brand Content
-
-Say "go" and the CMA writes SEO-optimized blog articles sourced from real customer conversations on Reddit, generates platform-specific social media posts for LinkedIn, X, Facebook, Instagram, TikTok, and YouTube, and creates AI search optimization content so your brand appears when prospects ask ChatGPT, Gemini, Perplexity, or Claude about your category.
-
-### 📡 Distribute — Automated Multi-Channel Publishing
-
-Content flows directly to your connected social accounts, scheduled and published without leaving the chat. Opportunity Agents monitor Reddit and social platforms for high-relevance conversations, scoring and surfacing them for you to act on. The full cycle — discover, create, distribute — happens in one conversation.
+🔗 **[Try Iriscale →](https://iriscale.com)**
 
 ---
 
-## Key Capabilities
+## How Iriscale works: Track. Diagnose. Create.
 
-| Category | What It Does |
+### 1. Track: see exactly where you rank, on every major AI engine
+
+Iriscale tracks how ChatGPT, Gemini, Claude, Grok and Perplexity answer your buyers' questions: who gets named, who gets cited, and where you stand. Updated continuously.
+
+### 2. Diagnose: know exactly which questions you're losing, and why
+
+Every question customers ask AI that you're not answering, ranked by what it's worth if you were. You know exactly what to create and why it matters.
+
+### 3. Create: on-brand, ready-to-publish content that closes the gaps
+
+Articles, answers, pages and social posts written in your brand voice, ready to publish, not ready to edit. No writer required.
+
+---
+
+## Key capabilities
+
+| Category | What it does |
 |---|---|
-| **AI Marketing Strategy** | Full marketing assessment, phased action plans, prioritized recommendations |
-| **Content Creation** | Blog articles, social posts, landing page copy — all on-brand and SEO-optimized |
-| **AI Search Optimization** | Visibility tracking and optimization across ChatGPT, Gemini, Perplexity, Claude, and Copilot |
-| **Social Media Management** | Generate, schedule, and publish across 6 platforms from a single conversation |
-| **Competitive Intelligence** | Competitor analysis, keyword gap identification, market positioning insights |
-| **Opportunity Discovery** | AI agents that monitor Reddit and social channels for sales and content opportunities |
-| **Buyer Persona Mapping** | Extracts and maps buyer personas to pain points, journeys, and content strategies |
-| **Knowledge Base** | Strategies, analyses, and plans saved automatically — the CMA remembers where you left off |
-
-**19 specialized skills. 78 tools. One chat interface. Every marketing action.**
+| **AI Search Rank Tracking** | Track your visibility across ChatGPT, Claude, Gemini, Perplexity, and Grok |
+| **AI Optimization** | Discover the questions customers ask AI systems, then auto-generate and place the answers on your site |
+| **Keyword Repository** | AI-powered keyword research with volume, competition, and product linking |
+| **Competitor Analysis** | Auto-generated competitive intel reports with sales battlecards |
+| **Content Architecture** | AI builds your complete website page hierarchy with SEO and publishing workflows |
+| **Topic Strategy** | Turn one idea into full-funnel content topics across every stage of the buyer journey |
+| **Articles** | AI-generated articles with approval workflows and bulk management |
+| **Social Management** | Generate, schedule, and publish platform-optimized content across 7 connected platforms |
+| **Opportunity Agent** | AI monitors Reddit and social channels to find sales opportunities, with response drafts |
+| **Brand Guidelines** | Auto-generated writing style guide so every piece of AI content sounds like you |
 
 ---
 
-## Who Is IriScale For?
+## Who is Iriscale for?
 
-- **Startup founders** managing marketing without a dedicated team
+- **Startup founders** running marketing without a dedicated team
 - **Marketing managers** at growing B2B companies with limited resources
 - **Agencies** managing multiple client accounts who need to scale execution
-- **B2B SaaS companies** that need expert-level strategy without the expert-level headcount
+- **Local and specialty businesses** that want to be the answer when customers ask AI who to hire
 
 ---
 
 ## Pricing
 
-| Plan | Price | Best For |
+| Plan | Price | Best for |
 |---|---|---|
-| **Startup** | $199/mo | Solo founders and early-stage teams |
-| **Small Business** | $399/mo | Growing teams scaling their marketing |
-| **Enterprise** | Custom | Multi-brand orgs and agencies |
+| **Starter** | $200/mo | Founders and small teams getting started |
+| **Scale** | $400/mo | Growing teams scaling their marketing |
+| **Managed** | from $1,000/mo | A dedicated team runs Iriscale for you |
 
-No long-term contracts. Flexible upgrades and downgrades.
+Every plan includes AI search tracking, research, content generation, and social publishing; the tiers differ in the volume of projects, keywords, and team seats. No long-term contracts, upgrade or downgrade at any time.
 
-🔗 **[See plans and pricing →](https://iriscale.com/#pricing)**
+🔗 **[See plans and pricing →](https://iriscale.com/pricing)**
 
 ---
 
-## Get Started
+## Open source: Iriscale Voice
+
+**[iriscale_voice](https://github.com/justbuild-it/iriscale_voice)** · Run many coding-agent sessions in parallel. Each one tells you, by name, the moment it is done, blocked on a permission, or has died. Free, MIT licensed, zero dependencies, built for Claude Code and Codex CLI on macOS, Windows, and Linux.
+
+Install in Claude Code:
+
+```
+/plugin marketplace add justbuild-it/iriscale_voice
+/plugin install iriscale-voice@iriscale
+/iriscale-voice:test
+```
+
+Install for Codex on Windows (PowerShell):
+
+```powershell
+irm https://raw.githubusercontent.com/justbuild-it/iriscale_voice/main/install.ps1 | iex
+```
+
+Our engineers built it so the agents could work while they do. Stars, issues, and pull requests welcome.
+
+---
+
+## Get started
 
 <div align="center">
 
-**Ready to replace your marketing stack with one AI conversation?**
+**Ready to get found where your customers are actually searching?**
 
 [![Get Started](https://img.shields.io/badge/Get_Started-iriscale.com-0066FF?style=for-the-badge&logo=rocket&logoColor=white)](https://iriscale.com)
 
@@ -102,7 +121,7 @@ No long-term contracts. Flexible upgrades and downgrades.
 
 ## About JustBuildIt
 
-**JustBuildIt** the drive behind IriScale. We build AI-powered tools that help B2B companies grow faster with less overhead. Based on the belief that AI should do the work, not just suggest it.
+**JustBuildIt** is the company behind Iriscale. We believe AI should do the work, not just suggest it: agents run your marketing, people review and approve.
 
 🌐 **Website:** [iriscale.com](https://iriscale.com)
 
@@ -110,6 +129,6 @@ No long-term contracts. Flexible upgrades and downgrades.
 
 <div align="center">
 
-<sub>© 2026 IriScale by JustBuildIt. All rights reserved.</sub>
+<sub>© 2026 Iriscale by JustBuildIt. All rights reserved.</sub>
 
 </div>
